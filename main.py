@@ -1,8 +1,8 @@
 """Cat resignation letter entry for make.fun.
 
 A house cat hands in its formal one-line resignation from the job of
-living with its human. The program writes that single line (25 words)
-to /output/entry.txt and prints it.
+living with its human. The program writes that single line
+(25 words, 131 characters) to /output/entry.txt and prints it.
 """
 
 import os
