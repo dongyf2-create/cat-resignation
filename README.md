@@ -4,6 +4,15 @@
 
 # cat-resignation
 
-The Cat's One-Line Resignation Letter entry for [make.fun](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28): a program that writes one line, at most 25 words, in which a house cat formally resigns from its job of living with its human.
+An entry for [The Cat's One-Line Resignation Letter](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28) on make.fun.
 
-Run `python3 main.py` — it writes the line to `/output/entry.txt` and prints it too. The line is 25 words, 131 characters, one line only.
+The premise is simple: a house cat treats living with its human as
+a job, and after one too many empty bowls at 6 a.m. — with belly
+rubs still nowhere in the contract — it hands in a single formal
+line of resignation, polite, deadpan, and final.
+
+## Running it
+
+Run `python3 main.py` from the repository root. It writes that one
+line to `/output/entry.txt` and prints it too. The line is 25 words
+and 131 characters long, one line only, no extra text.

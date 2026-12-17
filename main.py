@@ -1,28 +1,30 @@
-"""Cat resignation letter entry for make.fun.
+"""Entry for The Cat's One-Line Resignation Letter.
 
-A house cat hands in its formal one-line resignation from the job of
-living with its human. The program writes that single line
-(25 words, 131 characters) to /output/entry.txt and prints it.
+A house cat, fed up with an empty bowl at dawn and a contract with
+no belly-rub clause, hands in one formal line of resignation.
+This script saves that line to the entry file and echoes it.
 """
 
 import os
+import sys
 
-LINE = (
+# The resignation itself: a single line, twenty-five words long.
+RESIGNATION = (
     "I hereby resign as your cat, effective immediately: "
     "the food bowl was empty at 6 a.m., "
     "and belly rubs are still not in my contract."
 )
 
-OUTPUT_DIR = "/output"
-OUTPUT_FILE = os.path.join(OUTPUT_DIR, "entry.txt")
+DESTINATION = os.path.join("/output", "entry.txt")
 
 
-def main():
-    os.makedirs(OUTPUT_DIR, exist_ok=True)
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as handle:
-        handle.write(LINE + "\n")
-    print(LINE)
+def deliver():
+    """Write the resignation line to the entry file and show it."""
+    os.makedirs(os.path.dirname(DESTINATION), exist_ok=True)
+    with open(DESTINATION, "w", encoding="utf-8") as out:
+        out.write(RESIGNATION + "\n")
+    sys.stdout.write(RESIGNATION + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    deliver()
